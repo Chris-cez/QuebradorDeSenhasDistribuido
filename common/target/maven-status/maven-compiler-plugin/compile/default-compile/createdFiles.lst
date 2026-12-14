@@ -1,0 +1,16 @@
+br/edu/utfpr/quebrasenhas/common/EspacoBusca$Lote.class
+br/edu/utfpr/quebrasenhas/common/mensagens/TarefaMsg.class
+br/edu/utfpr/quebrasenhas/common/rmi/StatusJob.class
+br/edu/utfpr/quebrasenhas/common/mensagens/ResultadoMsg.class
+br/edu/utfpr/quebrasenhas/common/EspacoBusca.class
+br/edu/utfpr/quebrasenhas/common/mensagens/StatusResultado.class
+br/edu/utfpr/quebrasenhas/common/Json.class
+br/edu/utfpr/quebrasenhas/common/Algoritmo.class
+br/edu/utfpr/quebrasenhas/common/rmi/ClienteCallback.class
+br/edu/utfpr/quebrasenhas/common/Topicos.class
+br/edu/utfpr/quebrasenhas/common/Estado.class
+br/edu/utfpr/quebrasenhas/common/rmi/ServicoQuebra.class
+br/edu/utfpr/quebrasenhas/common/Hashing.class
+br/edu/utfpr/quebrasenhas/common/rmi/JobNaoEncontradoException.class
+br/edu/utfpr/quebrasenhas/common/mensagens/TipoControle.class
+br/edu/utfpr/quebrasenhas/common/mensagens/ControleMsg.class

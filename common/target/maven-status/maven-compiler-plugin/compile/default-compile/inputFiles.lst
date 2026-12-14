@@ -1,0 +1,15 @@
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/Algoritmo.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/EspacoBusca.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/Estado.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/Hashing.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/Json.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/Topicos.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/mensagens/ControleMsg.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/mensagens/ResultadoMsg.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/mensagens/StatusResultado.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/mensagens/TarefaMsg.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/mensagens/TipoControle.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/rmi/ClienteCallback.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/rmi/JobNaoEncontradoException.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/rmi/ServicoQuebra.java
+/home/trv/Downloads/quebra-senhas/quebra-senhas/common/src/main/java/br/edu/utfpr/quebrasenhas/common/rmi/StatusJob.java
