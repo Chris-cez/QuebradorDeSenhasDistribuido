@@ -1,0 +1,1136 @@
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Iniciando worker w1 com 4 threads, Kafka em localhost:9092
+[main] INFO org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-workers-1
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = workers
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 60000
+	max.poll.records = 1
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+[main] INFO org.apache.kafka.common.telemetry.internals.KafkaMetricsCollector - initializing Kafka metrics collector
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka version: 3.7.1
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: e2494e6ffb89f828
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797214476757
+[main] INFO org.apache.kafka.clients.producer.ProducerConfig - ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = producer-1
+	compression.type = none
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+[main] INFO org.apache.kafka.common.telemetry.internals.KafkaMetricsCollector - initializing Kafka metrics collector
+[main] INFO org.apache.kafka.clients.producer.KafkaProducer - [Producer clientId=producer-1] Instantiated an idempotent producer.
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka version: 3.7.1
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: e2494e6ffb89f828
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797214476939
+[main] INFO org.apache.kafka.clients.consumer.ConsumerConfig - ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.include.jmx.reporter = true
+	auto.offset.reset = earliest
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-worker-w1-2
+	client.rack = 
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = true
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = worker-w1
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.leave.group.on.close = true
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.max.age.ms = 300000
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+[main] INFO org.apache.kafka.common.telemetry.internals.KafkaMetricsCollector - initializing Kafka metrics collector
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka version: 3.7.1
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka commitId: e2494e6ffb89f828
+[main] INFO org.apache.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1797214477032
+[main] INFO org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Subscribed to topic(s): controle
+[main] INFO org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer - [Consumer clientId=consumer-workers-1, groupId=workers] Subscribed to topic(s): tarefas
+[kafka-producer-network-thread | producer-1] INFO org.apache.kafka.clients.Metadata - [Producer clientId=producer-1] Cluster ID: quebra-senhas-cluster-001
+[controle-w1] INFO org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Cluster ID: quebra-senhas-cluster-001
+[main] INFO org.apache.kafka.clients.Metadata - [Consumer clientId=consumer-workers-1, groupId=workers] Cluster ID: quebra-senhas-cluster-001
+[kafka-producer-network-thread | producer-1] INFO org.apache.kafka.clients.producer.internals.TransactionManager - [Producer clientId=producer-1] ProducerId set to 6 with epoch 0
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Discovered group coordinator localhost:9092 (id: 2147483646 rack: null)
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] (Re-)joining group
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] (Re-)joining group
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Request joining group due to: need to re-join with the given member-id: consumer-worker-w1-2-a85315f4-7f68-4509-9d98-a728b38a506d
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] (Re-)joining group
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] Request joining group due to: need to re-join with the given member-id: consumer-workers-1-8532cc17-7adc-462e-84f1-fe139a02df09
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] (Re-)joining group
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Successfully joined group with generation Generation{generationId=1, memberId='consumer-worker-w1-2-a85315f4-7f68-4509-9d98-a728b38a506d', protocol='range'}
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Finished assignment for group at generation 1: {consumer-worker-w1-2-a85315f4-7f68-4509-9d98-a728b38a506d=Assignment(partitions=[controle-0])}
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Successfully synced group in generation Generation{generationId=1, memberId='consumer-worker-w1-2-a85315f4-7f68-4509-9d98-a728b38a506d', protocol='range'}
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Notifying assignor about the new Assignment(partitions=[controle-0])
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Adding newly assigned partitions: controle-0
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Found no committed offset for partition controle-0
+[controle-w1] INFO org.apache.kafka.clients.consumer.internals.SubscriptionState - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Resetting offset for partition controle-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}.
+[controle-w1] INFO br.edu.utfpr.quebrasenhas.worker.GerenciadorCancelamentos - Controle recebido: CANCELAR para job 7e2d4098-eae4-4546-9524-c33373ef6743
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] Successfully joined group with generation Generation{generationId=5, memberId='consumer-workers-1-8532cc17-7adc-462e-84f1-fe139a02df09', protocol='range'}
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] Finished assignment for group at generation 5: {consumer-workers-1-8532cc17-7adc-462e-84f1-fe139a02df09=Assignment(partitions=[tarefas-4, tarefas-5]), consumer-workers-1-69ad8fb1-11cf-4eda-b94f-88cc4f342e9c=Assignment(partitions=[tarefas-2, tarefas-3]), consumer-workers-1-4dcd1360-119e-42d7-95f6-3fe534ce9343=Assignment(partitions=[tarefas-0, tarefas-1])}
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] Successfully synced group in generation Generation{generationId=5, memberId='consumer-workers-1-8532cc17-7adc-462e-84f1-fe139a02df09', protocol='range'}
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerCoordinator - [Consumer clientId=consumer-workers-1, groupId=workers] Notifying assignor about the new Assignment(partitions=[tarefas-4, tarefas-5])
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-workers-1, groupId=workers] Adding newly assigned partitions: tarefas-4, tarefas-5
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerUtils - Setting offset for partition tarefas-5 to the committed offset FetchPosition{offset=361, offsetEpoch=Optional[0], currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}
+[main] INFO org.apache.kafka.clients.consumer.internals.ConsumerUtils - Setting offset for partition tarefas-4 to the committed offset FetchPosition{offset=384, offsetEpoch=Optional[0], currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}}
+[controle-w1] INFO org.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-worker-w1-2, groupId=worker-w1] Node -1 disconnected.
+[kafka-producer-network-thread | producer-1] INFO org.apache.kafka.clients.NetworkClient - [Producer clientId=producer-1] Node -1 disconnected.
+[main] INFO org.apache.kafka.clients.NetworkClient - [Consumer clientId=consumer-workers-1, groupId=workers] Node -1 disconnected.
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 3 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 1303 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 9 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 554 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 16 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 597 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 29 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 679 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 32 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 248 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 40 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 181 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 6 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 503 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 10 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 590 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 12 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 586 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 18 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 613 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 20 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 407 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 26 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 539 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 38 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 690 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 42 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 782 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 50 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 793 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 57 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 638 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 73 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 727 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 78 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 498 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 90 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 390 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 97 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 420 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 104 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 650 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 105 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 620 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 112 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 518 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 114 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 559 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 117 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 522 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 123 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 443 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 126 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 523 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 128 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 622 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 133 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 638 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 143 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 603 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 155 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 577 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 164 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 557 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 166 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 509 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 172 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 520 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 179 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 430 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 180 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 564 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 188 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 428 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 212 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 441 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 233 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 390 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 236 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 567 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 249 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 564 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 250 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 780 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 252 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 482 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 263 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 591 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 264 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 666 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 270 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 801 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 274 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 571 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 289 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 426 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 290 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 675 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 306 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 530 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 309 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 616 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 322 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 544 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 325 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 501 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 331 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 537 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 334 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 622 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 346 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 530 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 349 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 668 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 363 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 528 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 365 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 444 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 368 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 494 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 370 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 659 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 374 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 465 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 382 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 528 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 385 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 688 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 388 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 513 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 393 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 478 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 400 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 578 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 401 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 421 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 406 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 420 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 407 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 467 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 413 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 580 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 414 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 658 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 416 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 486 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 418 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 695 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 419 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 522 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 427 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 535 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 434 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 602 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 435 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 603 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 444 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 661 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 468 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 648 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 469 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 627 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 481 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 511 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 495 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 461 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 497 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 472 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 508 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 657 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 513 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 444 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 517 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 386 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 518 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 440 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 520 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 429 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 526 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 429 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 536 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 402 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 540 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 618 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 545 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 417 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 551 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 447 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 552 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 431 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 555 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 415 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 571 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 489 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 585 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 593 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 586 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 568 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 592 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 618 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 612 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 648 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 618 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 532 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 624 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 567 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 626 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 564 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 627 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 480 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 639 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 499 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 645 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 572 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 671 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 495 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 678 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 401 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 684 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 496 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 690 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 409 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 700 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 527 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 707 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 448 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 708 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 527 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 710 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 520 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 720 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 496 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 723 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 688 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 726 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 559 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 730 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 621 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 732 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 582 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 735 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 526 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 736 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 513 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 742 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 485 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 752 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 483 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 768 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 428 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 769 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 474 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 774 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 456 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 776 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 431 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 791 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 498 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 798 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 481 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 810 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 491 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 814 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 487 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 817 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 450 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 827 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 522 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 835 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 432 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 837 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 478 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 838 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 597 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 846 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 548 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 852 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 641 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 853 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 500 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 860 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 496 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 861 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 482 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 867 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 395 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 873 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 441 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 903 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 502 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 905 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 418 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 906 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 371 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 911 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 357 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 919 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 450 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 928 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 492 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 929 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 479 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 930 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 464 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 932 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 521 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 933 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 518 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 934 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 623 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 936 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 605 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 949 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 588 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 952 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 585 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 955 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 477 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 961 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 426 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 973 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 422 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 980 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 508 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 983 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 424 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 988 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 457 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 989 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 342 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 991 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 529 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 994 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 409 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 995 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 454 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1006 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 451 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1024 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 472 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1025 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 412 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1035 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 451 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1042 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 487 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1052 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 492 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1053 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 488 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1066 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 679 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1082 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 648 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1087 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 795 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1093 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 524 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1098 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 456 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1101 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 484 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1103 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 416 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1104 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 479 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1106 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 470 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1115 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 369 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1116 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 448 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1143 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 492 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1144 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 443 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1146 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 444 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1148 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 413 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1158 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 517 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1164 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 503 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1165 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 659 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1168 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 451 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1177 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 652 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1182 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 545 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1185 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 569 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1187 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 476 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1191 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 475 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1192 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 426 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1202 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 442 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1211 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 465 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1215 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 411 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1220 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 455 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1225 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 398 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1227 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 423 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1235 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 491 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1245 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 457 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1246 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 467 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1259 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 565 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1262 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 464 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1265 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 525 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1268 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 632 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1285 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 667 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1288 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 462 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1296 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 620 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1299 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 565 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1321 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 479 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1326 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 424 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1329 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 346 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1336 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 415 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1338 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 473 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1341 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 491 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1343 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 370 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1352 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 425 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1360 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 434 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1364 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 457 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1368 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 708 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1373 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 603 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1375 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 551 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1384 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 955 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1386 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 871 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1387 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 547 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1392 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 525 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1401 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 423 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1410 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 501 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1411 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 518 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1416 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 509 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1421 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 449 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1433 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 488 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1435 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 460 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1439 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 442 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1440 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 426 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1441 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 482 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1447 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 464 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1452 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 635 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1460 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 543 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1466 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 586 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1467 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 655 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1472 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 637 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1489 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 550 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1491 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 509 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1499 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 526 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1500 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 525 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1510 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 427 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1513 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 499 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1517 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 518 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1526 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 401 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1532 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 508 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1539 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 528 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1540 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 532 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1541 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 480 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1544 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 432 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1549 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 455 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1553 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 449 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1559 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 494 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1560 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 750 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1563 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 650 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1571 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 683 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1572 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 559 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1584 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 548 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1588 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 456 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1591 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 551 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1594 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 462 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1612 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 502 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1624 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 413 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1630 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 523 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1633 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 515 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1640 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 366 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1648 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 380 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1654 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 378 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1660 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 353 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1663 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 436 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1665 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 596 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1672 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 580 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1676 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 698 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1678 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 679 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1689 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 526 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1694 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 526 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1707 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 473 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1713 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 478 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1714 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 372 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1720 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 483 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1721 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 579 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1726 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 476 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1728 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 492 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1729 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 557 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1738 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 411 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1741 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 531 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1773 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 503 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1781 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 467 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1787 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 572 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1790 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 601 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1796 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 538 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1797 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 493 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1798 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 535 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1801 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 444 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1809 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 588 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1823 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 438 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1825 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 437 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1833 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 388 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1836 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 437 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1839 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 449 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1841 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 415 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1861 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 483 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1875 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 427 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1877 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 513 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1886 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 511 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1887 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 460 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1892 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 471 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1912 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 624 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1925 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 504 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1930 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 688 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1933 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 810 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1959 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 621 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1967 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 558 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1976 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 484 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1978 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 427 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1981 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 420 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1983 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 471 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1984 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 494 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1990 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 472 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1991 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 499 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1993 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 410 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2004 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 481 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2016 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 588 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2024 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 512 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2027 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 479 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2032 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 567 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2034 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 811 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2036 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 431 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2045 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 502 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2048 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 473 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2059 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 578 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2063 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 863 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2079 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 518 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2094 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 459 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2095 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 480 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2099 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 424 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2118 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 453 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2125 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 480 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2127 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 334 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2138 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 422 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2140 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 387 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2143 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: NAO_ENCONTRADA (1000000 senhas testadas em 450 ms)
+[controle-w1] INFO br.edu.utfpr.quebrasenhas.worker.GerenciadorCancelamentos - Controle recebido: CANCELAR para job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2152 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158: INTERROMPIDO (40000 senhas testadas em 32 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2173 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2176 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2187 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2192 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2194 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2196 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2201 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2202 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2209 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2216 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2220 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2226 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2240 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 51 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 58 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 62 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 67 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 68 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 86 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 94 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 95 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 110 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 113 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 121 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 122 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 129 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 136 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 148 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 149 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 171 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 181 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 186 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 189 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 192 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 200 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 201 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 203 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 220 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 226 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 231 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 239 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 248 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 254 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 259 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 260 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 266 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 280 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 303 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 305 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 321 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 328 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 345 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 350 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 352 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 353 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 357 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 362 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 375 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 380 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 383 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 387 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 394 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 396 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 397 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 429 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 446 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 447 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 455 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 458 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 462 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 467 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 479 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 482 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 490 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 512 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 514 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 531 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 533 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 534 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 535 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 541 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 546 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 558 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 566 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 572 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 574 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 583 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 584 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 588 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 589 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 598 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 604 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 614 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 615 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 617 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 620 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 628 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 630 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 633 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 634 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 640 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 641 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 643 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 646 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 647 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 648 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 649 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 655 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 657 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 658 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 659 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 665 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 674 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 677 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 679 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 680 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 681 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 695 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 697 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 703 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 704 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 705 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 714 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 715 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 724 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 733 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 737 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 753 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 756 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 760 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 761 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 765 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 770 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 778 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 780 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 785 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 787 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 789 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 794 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 797 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 799 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 803 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 806 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 807 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 821 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 823 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 833 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 836 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 841 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 842 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 847 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 850 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 866 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 868 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 880 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 884 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 885 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 886 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 887 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 890 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 892 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 894 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 896 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 904 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 917 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 918 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 920 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 927 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 935 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 939 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 947 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 950 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 976 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 981 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 986 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 992 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 993 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1000 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1004 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1009 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1010 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1016 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1018 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1021 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1029 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1032 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1038 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1045 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1047 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1057 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1067 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1071 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1073 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1076 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1083 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1091 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1092 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1096 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1099 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1108 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1109 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1123 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1124 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1127 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1136 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1142 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1147 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1152 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1153 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1155 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1174 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1178 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1180 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1181 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1189 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1193 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1194 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1196 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1200 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1206 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1208 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1210 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1212 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1232 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1238 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1247 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1254 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1263 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1278 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1295 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1300 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1303 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1305 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1308 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1309 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1319 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1320 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1325 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1327 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1339 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1340 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1347 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1353 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1356 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1362 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1367 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1369 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1371 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1377 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1382 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1385 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1394 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1399 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1400 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1403 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1405 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1409 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1419 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1422 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1430 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1431 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1454 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1456 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1469 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1470 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1476 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1488 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1490 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1506 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1508 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1511 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1514 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1518 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1522 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1527 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1537 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1542 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1545 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1558 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1569 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1570 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1576 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1579 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1590 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1592 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1598 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1605 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1619 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1627 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1636 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1657 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1659 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1666 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1667 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1668 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1675 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1682 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1691 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1698 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1699 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1703 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1704 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1717 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1727 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1750 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1754 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1757 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1769 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1772 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1778 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1788 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1789 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1794 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1814 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1828 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1842 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1844 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1849 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1854 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1856 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1865 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1873 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1874 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1888 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1894 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1896 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1897 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1904 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1905 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1907 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1914 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1922 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1924 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1942 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1944 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1946 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1948 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1949 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1956 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1957 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1960 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1980 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1988 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1994 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 1996 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2011 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2018 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2030 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2031 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2054 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2062 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2065 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2068 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2071 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2073 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2081 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2088 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2089 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2090 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2092 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2096 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2103 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2109 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2111 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2113 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2120 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2129 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2135 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2141 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2147 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2151 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2161 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2162 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2169 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2177 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2178 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2190 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2195 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2197 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2205 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2206 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2207 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2208 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2210 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2217 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2224 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2230 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2235 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 2236 do job 1a3b932a-c0e3-40e4-96cd-dfc6583a9158 descartado: job já encerrado
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 3 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 347 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 6 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 331 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 9 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 347 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 16 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 324 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 29 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 381 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 32 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 309 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 40 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 391 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 50 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 420 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 57 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 592 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 73 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 474 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 78 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 494 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 90 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 443 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 97 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 496 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 104 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 484 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 105 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 522 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 112 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 425 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 114 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 306 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 117 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 386 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 123 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 549 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 126 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 383 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 128 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 459 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 133 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 407 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 143 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 462 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 155 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 433 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 164 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 493 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 166 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 431 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 172 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 525 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 179 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 461 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 180 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 557 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 188 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 602 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 212 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 670 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 233 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 636 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 236 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 520 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 249 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 561 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 250 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 500 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 252 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 660 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 263 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 849 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 264 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 735 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 270 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 641 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 274 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 549 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 289 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 482 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 290 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 512 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 306 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 579 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 309 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 681 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 322 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 631 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 325 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 703 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 331 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 591 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 334 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 798 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 346 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 620 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 349 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 433 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 363 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 458 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 365 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 433 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 368 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 429 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 370 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 430 ms)
+[main] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Lote 374 do job c0b3196d-84e9-4e6a-939c-0871a7ae6f13: NAO_ENCONTRADA (1000000 senhas testadas em 400 ms)
+[shutdown-w1] INFO br.edu.utfpr.quebrasenhas.worker.Worker - Encerrando worker w1 (Ctrl+C)...

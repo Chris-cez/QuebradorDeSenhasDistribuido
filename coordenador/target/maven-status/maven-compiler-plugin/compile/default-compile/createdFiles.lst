@@ -1,0 +1,7 @@
+br/edu/utfpr/quebrasenhas/coordenador/Coordenador.class
+br/edu/utfpr/quebrasenhas/coordenador/ServicoQuebraImpl.class
+br/edu/utfpr/quebrasenhas/coordenador/GerenciadorJobs.class
+br/edu/utfpr/quebrasenhas/coordenador/ConsumidorResultados.class
+br/edu/utfpr/quebrasenhas/coordenador/ConfiguracaoCoordenador.class
+br/edu/utfpr/quebrasenhas/coordenador/Job.class
+br/edu/utfpr/quebrasenhas/coordenador/GerenciadorJobs$AcaoCallback.class

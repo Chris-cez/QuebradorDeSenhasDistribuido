@@ -1,0 +1,4 @@
+br/edu/utfpr/quebrasenhas/worker/ConfiguracaoWorker.class
+br/edu/utfpr/quebrasenhas/worker/CalculadorLote.class
+br/edu/utfpr/quebrasenhas/worker/GerenciadorCancelamentos.class
+br/edu/utfpr/quebrasenhas/worker/Worker.class

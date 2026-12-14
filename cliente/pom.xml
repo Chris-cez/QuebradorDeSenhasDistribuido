@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>br.edu.utfpr.quebrasenhas</groupId>
+        <artifactId>quebra-senhas</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>cliente</artifactId>
+    <packaging>jar</packaging>
+    <name>cliente</name>
+    <description>
+        Linha de comando que submete um hash ao coordenador via RMI, registra um
+        callback e mostra o progresso até a senha ser encontrada ou o espaço se esgotar.
+    </description>
+
+    <dependencies>
+        <dependency>
+            <groupId>br.edu.utfpr.quebrasenhas</groupId>
+            <artifactId>common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>cliente</finalName>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-assembly-plugin</artifactId>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <mainClass>br.edu.utfpr.quebrasenhas.cliente.Cliente</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
