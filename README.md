@@ -112,11 +112,5 @@ mvn -pl common test
 docker compose down
 ```
 
-## Integrantes
-
-- (nome 1) — infraestrutura (Docker, tópicos) e coordenador
-- (nome 2) — núcleo de cálculo (`EspacoBusca`, `Hashing`) e paralelismo no worker
-- (nome 3) — worker com Kafka e tolerância a falhas
-- (nome 4) — especificação, RMI, cliente e roteiro da demonstração
 
 _(substituam pelos nomes reais da equipe antes de entregar)_
