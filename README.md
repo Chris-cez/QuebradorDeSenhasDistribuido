@@ -111,6 +111,3 @@ mvn -pl common test
 # Ctrl+C no coordenador e em cada worker, depois:
 docker compose down
 ```
-
-
-_(substituam pelos nomes reais da equipe antes de entregar)_
